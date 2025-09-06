@@ -1,0 +1,4 @@
+col_channel_num = 2560
+col_num = 20
+row_num = 20
+channel_num = 128

@@ -1,0 +1,11 @@
+col_channel_num = 5120
+m_data_len = 2560
+col_num = 20
+calc_num = 128
+clac_cin_num = 16
+calc_cout_num = 8
+row_num = 20
+channel_in_num = 256
+channel_out_num = 128
+weight_len = 33792
+weight_num = 128

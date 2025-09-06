@@ -1,0 +1,8 @@
+col_num = 2560
+row_num = 20
+channel_num = 128
+scale_0 = 2542
+scale_1 = 2542
+scale_2 = 530255
+zero_0 = 48
+zero_1 = 48

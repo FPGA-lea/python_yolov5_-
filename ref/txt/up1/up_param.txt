@@ -1,0 +1,3 @@
+row_num = 40
+channel_num = 64
+len = 2560

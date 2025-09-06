@@ -1,0 +1,10 @@
+col_channel_num = 2560
+col_num = 160
+calc_num = 2
+clac_cin_num = 1
+calc_cout_num = 2
+row_num = 160
+channel_in_num = 16
+channel_out_num = 16
+weight_len = 2560
+weight_num = 16

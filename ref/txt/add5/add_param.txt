@@ -1,0 +1,7 @@
+col_num = 2560
+row_num = 40
+scale_0 = 7144
+scale_1 = 3500
+scale_2 = 800425
+zero_0 = 65
+zero_1 = 0
